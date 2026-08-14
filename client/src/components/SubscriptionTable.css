@@ -1,0 +1,196 @@
+.table-card {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.sub-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.sub-table thead th {
+  text-align: left;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  font-weight: 500;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--hairline);
+  white-space: nowrap;
+}
+
+.sub-table tbody td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.sub-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.sub-table tbody tr {
+  transition: background 0.2s ease, opacity 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.sub-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.row-warn {
+  border-left-color: var(--accent-amber);
+  background: rgba(245, 166, 35, 0.05);
+}
+
+.row-paused {
+  opacity: 0.5;
+  filter: grayscale(0.6);
+}
+
+.row-paused:hover {
+  background: transparent;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.cell-service__name {
+  font-weight: 500;
+}
+
+.cycle-pill {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--ink-900);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge--ok {
+  color: var(--text-muted);
+  background: var(--ink-900);
+  border: 1px solid var(--hairline);
+}
+
+.badge--soon {
+  color: #1a1206;
+  background: var(--accent-amber);
+}
+
+.badge--overdue {
+  color: #fff;
+  background: var(--accent-red);
+}
+
+.badge--paused {
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--hairline);
+}
+
+.sub-table__toggle-col {
+  text-align: center;
+  width: 70px;
+}
+
+.toggle {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: 999px;
+  border: none;
+  background: var(--hairline);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease;
+}
+
+.toggle--on {
+  background: var(--accent-teal-dim);
+}
+
+.toggle__thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.toggle--on .toggle__thumb {
+  transform: translateX(18px);
+  background: var(--accent-teal);
+}
+
+.toggle:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 64px 24px;
+  color: var(--text-muted);
+}
+
+.empty-state__mark {
+  font-size: 32px;
+  color: var(--accent-teal);
+  margin-bottom: 12px;
+}
+
+.empty-state h3 {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.table-skeleton {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.table-skeleton__row {
+  height: 44px;
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 760px) {
+  .sub-table {
+    font-size: 13px;
+  }
+  .sub-table thead th,
+  .sub-table tbody td {
+    padding: 10px 12px;
+  }
+}

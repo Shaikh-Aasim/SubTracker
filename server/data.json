@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3a7c84fc-3b97-4b4c-b8f4-0e74ab5d0883",
+    "serviceName": "Netflix",
+    "cost": 15.49,
+    "billingCycle": "Monthly",
+    "nextRenewalDate": "2026-08-17",
+    "status": "Paused"
+  },
+  {
+    "id": "178d7aef-5774-43df-960b-59292ac10043",
+    "serviceName": "Adobe Creative Cloud",
+    "cost": 599.88,
+    "billingCycle": "Yearly",
+    "nextRenewalDate": "2026-09-28",
+    "status": "Active"
+  },
+  {
+    "id": "9bc0bc83-46f6-4499-8ae6-520b27408b8d",
+    "serviceName": "Spotify",
+    "cost": 11.99,
+    "billingCycle": "Monthly",
+    "nextRenewalDate": "2026-08-14",
+    "status": "Active"
+  },
+  {
+    "id": "d1149329-ae41-49db-8e19-06015e5be3c2",
+    "serviceName": "Gym Plus (Old)",
+    "cost": 29.99,
+    "billingCycle": "Monthly",
+    "nextRenewalDate": "2026-09-03",
+    "status": "Active"
+  },
+  {
+    "id": "32247477-ab7e-45b2-8f22-f921938a74e3",
+    "serviceName": "Youtube",
+    "cost": 20,
+    "billingCycle": "Monthly",
+    "nextRenewalDate": "2026-08-14",
+    "status": "Active"
+  }
+]
