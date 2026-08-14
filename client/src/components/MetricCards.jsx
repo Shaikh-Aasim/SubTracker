@@ -37,7 +37,7 @@ export default function MetricCards({ monthlyBurnRate, upcomingRenewalCount, loa
             </>
           )}
         </div>
-        <div className="stat-card__foot">Within the next 7 days</div>
+        <div className="stat-card__foot">Active subscriptions, within 7 days</div>
       </div>
     </div>
   );
